@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "cyanometdb",
+  "schema:description": "CyanoMetDB is a comprehensive, open-access database of secondary metabolites from cyanobacteria. It includes molecular structures (SMILES, InChI), compound names, molecular formulas, and extensive metadata such as sample source (genus, species), and literature references. The dataset is curated from peer-reviewed literature and is designed to support the identification of cyanobacterial metabolites in environmental samples. This brick contains Version 03 (2024) of the database.",
+  "schema:keywords": ["cyanobacteria", "metabolomics", "secondary metabolites", "toxins", "natural products", "environmental chemistry"],
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "3.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/cyanometdb.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

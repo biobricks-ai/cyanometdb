@@ -1,0 +1,72 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/cyanometdb.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "CyanoMetDB_Identifier",
+          "titles": "CyanoMetDB Identifier",
+          "dc:description": "Unique identifier for the compound in CyanoMetDB",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "CompoundName",
+          "titles": "Compound Name",
+          "dc:description": "Common name of the compound",
+          "datatype": "string"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "InChI",
+          "titles": "InChI",
+          "dc:description": "International Chemical Identifier",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "InChlKey",
+          "titles": "InChIKey",
+          "dc:description": "Hashed version of the InChI",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "MolecularWeight",
+          "titles": "Molecular Weight",
+          "dc:description": "Molecular weight of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "MonoisotopicMass",
+          "titles": "Monoisotopic Mass",
+          "dc:description": "Monoisotopic mass of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "Genus",
+          "titles": "Genus",
+          "dc:description": "Genus of the cyanobacteria producing the metabolite",
+          "datatype": "string"
+        },
+        {
+          "name": "Species",
+          "titles": "Species",
+          "dc:description": "Species of the cyanobacteria",
+          "datatype": "string"
+        }
+      ],
+      "primaryKey": "CyanoMetDB_Identifier"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
