@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 7d3cdbaed50d233d72152c329c41a8c6
+      size: 661
+    outs:
+    - path: download/CyanoMetDB_V03_2024.csv
+      hash: md5
+      md5: 13e9bb50bbb5fd9245137d06cfd91020
+      size: 3689880
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/CyanoMetDB_V03_2024.csv
+      hash: md5
+      md5: 13e9bb50bbb5fd9245137d06cfd91020
+      size: 3689880
+    - path: stages/02_build.py
+      hash: md5
+      md5: 220f14758d9f43afcd47bc85e0e053ae
+      size: 911
+    outs:
+    - path: brick/cyanometdb.parquet
+      hash: md5
+      md5: c1a65edb1da8760ee964d71a45ce4087
+      size: 1472642
