@@ -1,0 +1,39 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/cyanometdb",
+  "dcterms:title": "CyanoMetDB -- Comprehensive database of secondary metabolites from cyanobacteria (V03 2024)",
+  "dcterms:description": "A parquet materialization of CyanoMetDB, a comprehensive community-curated database of secondary metabolites (cyanotoxins and other bioactive compounds) from cyanobacteria. The download stage fetches CyanoMetDB_V03_2024.csv from Zenodo record 13854577. CyanoMetDB is published by Janssen, Jones, Pinto and ~25 co-authors (EAWAG and international collaborators).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://zenodo.org/api/records/13854577/files/CyanoMetDB_V03_2024.csv/content\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://zenodo.org/records/13854577",
+      "quote": "License: Creative Commons Attribution 4.0 International",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (BioBricks licensing-provenance annotator). The download stage fetches CyanoMetDB_V03_2024.csv from Zenodo record 13854577; that record's authoritative Zenodo landing page states the license is 'Creative Commons Attribution 4.0 International' (CC BY 4.0). CC BY 4.0 permits commercial use and redistribution with attribution, so licenseClass=attribution and merckCommercialUse=permitted (matching the ontology's CC BY 4.0 reference example). Reviewer should ensure attribution to the CyanoMetDB authors is carried on redistribution.",
+  "dcterms:creator": "Elisabeth M-L Janssen, Martin R Jones, Ernani Pinto, and co-authors",
+  "dcterms:publisher": "Zenodo",
+  "dcterms:identifier": "10.5281/zenodo.13854577",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://zenodo.org/records/13854577",
+      "dcterms:title": "S75 | CyanoMetDB | Comprehensive database of secondary metabolites from cyanobacteria (V03 2024)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:downloadURL": "https://zenodo.org/api/records/13854577/files/CyanoMetDB_V03_2024.csv/content",
+      "dcat:landingPage": "https://zenodo.org/records/13854577",
+      "dcterms:publisher": "Zenodo"
+    }
+  ]
+}
